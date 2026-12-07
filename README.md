@@ -12,7 +12,7 @@ The server listens on port `3000` by default and respects the `PORT` environment
 
 ## Deploy to Render
 
-This repository includes a Render Blueprint in `render.yaml`. Create a new Blueprint from the repository, then set the secret `MONGODB_URI` when prompted. The URI is kept in the ignored local `.env.local` file and is not committed. Add the Render service's outbound IPs to your Atlas Network Access list, or configure the appropriate Atlas access policy for your deployment.
+This repository includes a Render Blueprint in `render.yaml`. Create a new Blueprint from the repository, then set `MONGODB_URI` and `GEMINI_API_KEY` when prompted. These secrets are kept in the ignored local `.env.local` file and are not committed. Add the Render service's outbound IPs to your Atlas Network Access list, or configure the appropriate Atlas access policy for your deployment.
 
 ## Postman
 
