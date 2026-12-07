@@ -1,0 +1,25 @@
+$kind: http-request
+name: Create Order
+order: 5000
+url: '{{base_url}}/api/orders'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Ali Wambai",
+      "phone": "07123456789",
+      "lessonIDs": ["{{lesson_id}}"],
+      "items": [
+        {
+          "lessonId": "{{lesson_id}}",
+          "subject": "Math",
+          "location": "London",
+          "price": 100,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 100
+    }

@@ -50,7 +50,7 @@
       "subject": "Chess Strategy Club",
       "location": "Westminster",
       "price": 20,
-      "spaces": 4,
+      "spaces": 0,
       "initialSpaces": 5,
       "image": "/images/coursepay-lesson-chess.jpg",
       "rating": 4.9,
@@ -110,7 +110,7 @@
       "subject": "Classical Piano & Music",
       "location": "Richmond",
       "price": 45,
-      "spaces": 4,
+      "spaces": 2,
       "initialSpaces": 5,
       "image": "/images/coursepay-lesson-music.jpg",
       "rating": 5,
@@ -140,7 +140,7 @@
       "subject": "Creative Writing Workshop",
       "location": "Hampstead",
       "price": 26,
-      "spaces": 5,
+      "spaces": 0,
       "initialSpaces": 5,
       "image": "/images/coursepay-lesson-writing.jpg",
       "rating": 4.8,
@@ -219,6 +219,50 @@
       "totalPrice": 65,
       "totalSpaces": 2,
       "createdAt": "2026-12-07T10:08:00.206Z"
+    },
+    {
+      "_id": "6b16afe63d684f7e3880fc44",
+      "name": "ali",
+      "phone": "07008008008",
+      "lessonIDs": [
+        "65f1a011a84f3c0018a10010",
+        "65f1a011a84f3c0018a10010",
+        "65f1a011a84f3c0018a10010",
+        "65f1a011a84f3c0018a10010",
+        "65f1a011a84f3c0018a10010",
+        "65f1a011a84f3c0018a10004",
+        "65f1a011a84f3c0018a10004",
+        "65f1a011a84f3c0018a10004",
+        "65f1a011a84f3c0018a10004",
+        "65f1a011a84f3c0018a10008",
+        "65f1a011a84f3c0018a10008"
+      ],
+      "items": [
+        {
+          "lessonId": "65f1a011a84f3c0018a10010",
+          "subject": "Creative Writing Workshop",
+          "location": "Hampstead",
+          "price": 26,
+          "quantity": 5
+        },
+        {
+          "lessonId": "65f1a011a84f3c0018a10004",
+          "subject": "Chess Strategy Club",
+          "location": "Westminster",
+          "price": 20,
+          "quantity": 4
+        },
+        {
+          "lessonId": "65f1a011a84f3c0018a10008",
+          "subject": "Classical Piano & Music",
+          "location": "Richmond",
+          "price": 45,
+          "quantity": 2
+        }
+      ],
+      "totalPrice": 300,
+      "totalSpaces": 11,
+      "createdAt": "2026-12-07T13:08:54.706Z"
     }
   ],
   "contacts": [

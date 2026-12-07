@@ -1,0 +1,17 @@
+$kind: http-request
+name: Submit Contact Message
+order: 7000
+url: '{{base_url}}/api/contact'
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Ali Wambai",
+      "email": "ali@example.com",
+      "phone": "07123456789",
+      "subject": "Question about lessons",
+      "message": "I would like more information about the lessons."
+    }

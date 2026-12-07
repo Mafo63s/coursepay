@@ -1,0 +1,5 @@
+$kind: http-request
+name: Get All Orders
+order: 6000
+url: '{{base_url}}/api/orders'
+method: GET

@@ -1,0 +1,9 @@
+$kind: http-request
+name: Search Lessons
+order: 2000
+url: '{{base_url}}/api/lessons/search?q=math'
+method: GET
+queryParams:
+  - key: q
+    value: math
+    description: Search text
