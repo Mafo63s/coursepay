@@ -12,7 +12,8 @@
       "reviewsCount": 38,
       "category": "STEM",
       "dayTime": "Tuesdays · 16:30 - 18:00",
-      "description": "Advanced problem solving, mental math strategies, and competition preparation."
+      "description": "Advanced problem solving, mental math strategies, and competition preparation.",
+      "teacher": "Dr. Hannah Patel"
     },
     {
       "_id": "65f1a011a84f3c0018a10002",
@@ -26,7 +27,8 @@
       "reviewsCount": 44,
       "category": "Tech",
       "dayTime": "Thursdays · 17:00 - 18:30",
-      "description": "Hands-on microcontroller programming, sensor circuits, and autonomous vehicle builds."
+      "description": "Hands-on microcontroller programming, sensor circuits, and autonomous vehicle builds.",
+      "teacher": "Mr. Daniel Osei"
     },
     {
       "_id": "65f1a011a84f3c0018a10003",
@@ -40,21 +42,23 @@
       "reviewsCount": 29,
       "category": "Creative",
       "dayTime": "Wednesdays · 16:00 - 17:30",
-      "description": "Color theory, acrylic painting techniques, sketching, and sculptural crafts."
+      "description": "Color theory, acrylic painting techniques, sketching, and sculptural crafts.",
+      "teacher": "Ms. Clara Bennett"
     },
     {
       "_id": "65f1a011a84f3c0018a10004",
       "subject": "Chess Strategy Club",
       "location": "Westminster",
       "price": 20,
-      "spaces": 5,
+      "spaces": 4,
       "initialSpaces": 5,
       "image": "/images/chess.jpg",
       "rating": 4.9,
       "reviewsCount": 52,
       "category": "Strategy",
       "dayTime": "Mondays · 16:30 - 17:45",
-      "description": "Tactics, opening gambits, endgame mastery, and weekly rated tournaments."
+      "description": "Tactics, opening gambits, endgame mastery, and weekly rated tournaments.",
+      "teacher": "Mr. Arthur Novak"
     },
     {
       "_id": "65f1a011a84f3c0018a10005",
@@ -68,7 +72,8 @@
       "reviewsCount": 31,
       "category": "STEM",
       "dayTime": "Fridays · 16:30 - 18:00",
-      "description": "Hands-on chemistry reactions, physics experiments, and microscopic biology."
+      "description": "Hands-on chemistry reactions, physics experiments, and microscopic biology.",
+      "teacher": "Dr. Priya Nair"
     },
     {
       "_id": "65f1a011a84f3c0018a10006",
@@ -82,7 +87,8 @@
       "reviewsCount": 27,
       "category": "Athletics",
       "dayTime": "Saturdays · 10:00 - 11:15",
-      "description": "Stroke perfection, endurance building, and water safety certified coaching."
+      "description": "Stroke perfection, endurance building, and water safety certified coaching.",
+      "teacher": "Coach Liam Gallagher"
     },
     {
       "_id": "65f1a011a84f3c0018a10007",
@@ -96,21 +102,23 @@
       "reviewsCount": 23,
       "category": "Creative",
       "dayTime": "Wednesdays · 17:00 - 18:30",
-      "description": "Voice projection, improvisational theatre games, and term-end stage performance."
+      "description": "Voice projection, improvisational theatre games, and term-end stage performance.",
+      "teacher": "Ms. Sophie Carter"
     },
     {
       "_id": "65f1a011a84f3c0018a10008",
       "subject": "Classical Piano & Music",
       "location": "Richmond",
       "price": 45,
-      "spaces": 5,
+      "spaces": 4,
       "initialSpaces": 5,
       "image": "/images/music.jpg",
       "rating": 5,
       "reviewsCount": 20,
       "category": "Music",
       "dayTime": "Mondays · 17:00 - 18:15",
-      "description": "Individual and small-group classical technique, rhythm reading, and performance."
+      "description": "Individual and small-group classical technique, rhythm reading, and performance.",
+      "teacher": "Prof. Julian Vance"
     },
     {
       "_id": "65f1a011a84f3c0018a10009",
@@ -119,12 +127,13 @@
       "price": 22,
       "spaces": 5,
       "initialSpaces": 5,
-      "image": "/images/swimming.jpg",
+      "image": "/images/karate.jpg",
       "rating": 4.9,
       "reviewsCount": 36,
       "category": "Athletics",
       "dayTime": "Tuesdays · 17:15 - 18:30",
-      "description": "Traditional Shotokan forms, balance, discipline, and belt grading progression."
+      "description": "Traditional Shotokan forms, balance, discipline, and belt grading progression.",
+      "teacher": "Sensei Kenji Sato"
     },
     {
       "_id": "65f1a011a84f3c0018a10010",
@@ -133,12 +142,13 @@
       "price": 26,
       "spaces": 5,
       "initialSpaces": 5,
-      "image": "/images/math.jpg",
+      "image": "/images/writing.jpg",
       "rating": 4.8,
       "reviewsCount": 17,
       "category": "Creative",
       "dayTime": "Thursdays · 16:30 - 17:45",
-      "description": "Story arcs, poetic devices, character development, and publishing student anthologies."
+      "description": "Story arcs, poetic devices, character development, and publishing student anthologies.",
+      "teacher": "Ms. Eleanor Brooks"
     }
   ],
   "orders": [
@@ -181,6 +191,34 @@
       "totalPrice": 25,
       "totalSpaces": 1,
       "createdAt": "2026-11-12T10:16:58.034Z"
+    },
+    {
+      "_id": "6b1685805bf5860247290a93",
+      "name": "ali",
+      "phone": "07008008008",
+      "lessonIDs": [
+        "65f1a011a84f3c0018a10004",
+        "65f1a011a84f3c0018a10008"
+      ],
+      "items": [
+        {
+          "lessonId": "65f1a011a84f3c0018a10004",
+          "subject": "Chess Strategy Club",
+          "location": "Westminster",
+          "price": 20,
+          "quantity": 1
+        },
+        {
+          "lessonId": "65f1a011a84f3c0018a10008",
+          "subject": "Classical Piano & Music",
+          "location": "Richmond",
+          "price": 45,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 65,
+      "totalSpaces": 2,
+      "createdAt": "2026-12-07T10:08:00.206Z"
     }
   ],
   "contacts": [
