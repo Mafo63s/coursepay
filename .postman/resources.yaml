@@ -3,6 +3,7 @@ workspace:
   id: 93a33627-f0d5-48ee-84a1-a84a9dd7af86
 
 # Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
 cloudResources:
   globals:
     ../postman/globals/workspace.globals.yaml: 35103584-e16e-43b4-86b2-b15f08286814
