@@ -1,0 +1,28 @@
+[{
+  "_id": "6b1685805bf5860247290a93",
+  "name": "ali",
+  "phone": "07008008008",
+  "lessonIDs": [
+    "65f1a011a84f3c0018a10004",
+    "65f1a011a84f3c0018a10008"
+  ],
+  "items": [
+    {
+      "lessonId": "65f1a011a84f3c0018a10004",
+      "subject": "Chess Strategy Club",
+      "location": "Westminster",
+      "price": 20,
+      "quantity": 1
+    },
+    {
+      "lessonId": "65f1a011a84f3c0018a10008",
+      "subject": "Classical Piano & Music",
+      "location": "Richmond",
+      "price": 45,
+      "quantity": 1
+    }
+  ],
+  "totalPrice": 65,
+  "totalSpaces": 2,
+  "createdAt": "2026-12-07T10:08:00.206Z"
+}]

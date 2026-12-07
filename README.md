@@ -22,3 +22,9 @@ The lesson and homepage images are bundled locally. Their Pexels sources and lic
 
 
 links
+https://educlub-after-school-activities-lessons-1.onrender.com
+https://educlub-after-school-activities-lessons-1.onrender.com/lessons
+
+https://github.com/Mafo63s/coursepay
+https://github.com/Mafo63s/coursepay/tree/main/src
+
