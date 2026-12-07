@@ -1,0 +1,5 @@
+$kind: http-request
+name: Reset Lessons
+order: 4000
+url: '{{base_url}}/api/lessons/reset'
+method: POST
