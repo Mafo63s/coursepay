@@ -17,3 +17,8 @@ This repository includes a Render Blueprint in `render.yaml`. Create a new Bluep
 ## Postman
 
 Import `postman/Coursepay.postman_collection.json` into Postman. Set the collection variable `baseUrl` to your local server or deployed Render service URL (for example, `https://your-service.onrender.com`) and run the requests.
+
+The lesson and homepage images are bundled locally. Their Pexels sources and license are listed in [public/images/COURSEPAY_IMAGE_CREDITS.md](public/images/COURSEPAY_IMAGE_CREDITS.md).
+
+
+links

@@ -435,8 +435,8 @@
               <div class="lg:col-span-6">
                 <div class="relative rounded-2xl overflow-hidden bg-[#EAE5DC] border border-[#E5E0D8] min-h-[300px] lg:h-full">
                   <img
-                    :src="heroCampusImg"
-                    alt="Students collaborating with a specialist mentor in a sunlit London workshop"
+                    :src="heroImage"
+                    alt="Students collaborating on a robotics project with their teacher"
                     referrerPolicy="no-referrer"
                     class="w-full h-full object-cover"
                     @error="handleImageError"
@@ -1300,7 +1300,7 @@ import {
   Send,
   User
 } from 'lucide-vue-next';
-import heroCampusImg from './assets/images/hero_campus_studio_1796634442937.jpg';
+const heroImage = '/images/coursepay-hero.jpg';
 
 interface Lesson {
   _id: string;
