@@ -1,0 +1,119 @@
+{
+  "info": {
+    "_postman_id": "cbf7140e-276f-4efb-889e-905ce31d734e",
+    "name": "Coursepay API",
+    "description": "API requests for Coursepay. Set baseUrl to the local server or deployed Render service.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "lessonId",
+      "value": "65f1a011a84f3c0018a10001"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "List lessons",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/lessons"
+      }
+    },
+    {
+      "name": "Search lessons",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/lessons/search?q=math"
+      }
+    },
+    {
+      "name": "Create order",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Taylor Morgan\",\n  \"phone\": \"02079460000\",\n  \"lessonIDs\": [\"{{lessonId}}\"],\n  \"items\": [],\n  \"totalPrice\": 25\n}"
+        },
+        "url": "{{baseUrl}}/api/orders"
+      }
+    },
+    {
+      "name": "Update lesson spaces",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"spaces\": 5\n}"
+        },
+        "url": "{{baseUrl}}/api/lessons/{{lessonId}}"
+      }
+    },
+    {
+      "name": "List orders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/orders"
+      }
+    },
+    {
+      "name": "Submit contact inquiry",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Taylor Morgan\",\n  \"email\": \"taylor@example.com\",\n  \"phone\": \"02079460000\",\n  \"subject\": \"Course information\",\n  \"message\": \"Please send me details about the next course term.\"\n}"
+        },
+        "url": "{{baseUrl}}/api/contact"
+      }
+    },
+    {
+      "name": "List contact inquiries",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/contact"
+      }
+    },
+    {
+      "name": "View request logs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/logs"
+      }
+    }
+  ]
+}

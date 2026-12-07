@@ -1,0 +1,6 @@
+{
+  "name": "Coursepay",
+  "description": "Coursepay is a full-stack Vue.js and Node.js/Express application for booking and paying for after-school classes and activities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
